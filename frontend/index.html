@@ -1,0 +1,45 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sentinel AI Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>🛡 SENTINEL AI</h1>
+        <p>Intelligent Cloud Failure Prediction</p>
+    </header>
+
+    <main>
+        <h2>Cloud Monitoring Dashboard</h2>
+
+        <div class="cards">
+            <div class="card">
+                <h3>CPU Usage</h3>
+                <p id="cpu">45%</p>
+            </div>
+
+            <div class="card">
+                <h3>Memory Usage</h3>
+                <p id="memory">62%</p>
+            </div>
+
+            <div class="card">
+                <h3>Server Status</h3>
+                <p id="status">Healthy</p>
+            </div>
+        </div>
+
+        <button onclick="predictFailure()">
+            Predict Cloud Failure
+        </button>
+
+        <h3 id="result">Waiting for prediction...</h3>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
